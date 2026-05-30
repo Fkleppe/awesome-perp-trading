@@ -72,6 +72,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [The Block Data](https://www.theblock.co/data) — Crypto market data including derivatives metrics.
 - [Token Terminal](https://tokenterminal.com) — Financial metrics for DeFi protocols including perp DEXes.
 - [Dune Analytics](https://dune.com) — Community-built dashboards for on-chain perp data.
+- [SENTINEL Research](https://sentinelresearch.app) — Crypto perp factor-stack scanner for Bybit. One score per symbol from funding rate, open interest delta, volume participation, BTC regime, and breadth. Public per-tier performance and per-signal receipts (misses included).
 
 ## Funding Rate Tools
 

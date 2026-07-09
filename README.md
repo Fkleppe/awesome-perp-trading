@@ -23,6 +23,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 ### Orderbook-Based
 
 - [Hyperliquid](https://hyperliquid.xyz) — High-performance L1 with fully onchain orderbook. Largest perp DEX by volume.
+- [Dexly](https://dexly.trade) — Self-custodial mobile app for trading Hyperliquid perps, spot, tokenized stocks & prediction markets, with copy trading.
 - [dYdX](https://dydx.trade) — Cosmos-based orderbook DEX with decentralized governance.
 - [Aevo](https://aevo.xyz) — Options and perpetuals with off-chain orderbook, on-chain settlement.
 - [Backpack](https://backpack.exchange) — Regulated exchange built on Solana with perp trading.

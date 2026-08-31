@@ -90,6 +90,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [DeBank](https://debank.com) — DeFi portfolio tracker supporting perp positions.
 - [Zapper](https://zapper.xyz) — Multi-chain portfolio management.
 - [Nansen Portfolio](https://nansen.ai) — Wallet analytics and smart money tracking.
+- [RektCalc](https://rektcalc.com) — Free liquidation price, position sizing, funding rate, and DCA calculators for perp traders. Client-side, no signup, formulas documented on the site's Learn hub.
 
 ## Trading Bots & Automation
 

@@ -78,6 +78,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [PerpFinder Funding Rates](https://perpfinder.com/tools/funding-rates) — Live funding rates across all major perp DEXes.
 - [CoinGlass Funding](https://www.coinglass.com/FundingRate) — Aggregated funding rates across CEX and DEX.
 - [Coinalyze Funding](https://coinalyze.net/funding-rate) — Historical and real-time funding rate charts.
+- [Z Market Lab](https://zmarketlab.com/en/funding-rates) — Live funding rates across centralized exchanges and perp DEXes, side by side.
 
 ## Liquidation Trackers
 

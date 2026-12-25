@@ -72,6 +72,7 @@ Perpetual futures (perps) are the most traded instrument in crypto, with daily v
 - [The Block Data](https://www.theblock.co/data) — Crypto market data including derivatives metrics.
 - [Token Terminal](https://tokenterminal.com) — Financial metrics for DeFi protocols including perp DEXes.
 - [Dune Analytics](https://dune.com) — Community-built dashboards for on-chain perp data.
+- [HyperWhale](https://hyperwhale.xyz) — Non-custodial Hyperliquid whale tracker and copy/counter terminal with anti-MM churn filtering.
 
 ## Funding Rate Tools
 
